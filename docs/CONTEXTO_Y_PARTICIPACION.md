@@ -18,12 +18,12 @@ En 2026, con asistencia del agente, se preservaron los originales, se recuperaro
 
 La configuración activa de Agora corresponde al proyecto propio Videollamada y difiere del identificador del archivo histórico. Firebase corresponde al proyecto conservado. La configuración real y la implementación permanecen privadas.
 
-## Qué puedo explicar a partir del caso
+## Aprendizajes personales
 
-- Diferencia entre los datos de una sala y los medios de una llamada.
-- Relación entre identidad, asignación, canal y pistas.
-- Manejo de eventos y controles en una interfaz web.
-- Importancia del teclado, foco y nombres de los controles.
-- Necesidad de cerrar sesiones, detener pistas y validar cambios de estado.
+A partir de este trabajo aprendí de forma básica cómo se relacionan una sala, su identificador y el canal donde se encuentran los participantes de una llamada RTC. También tuve una primera experiencia usando Firebase: una base de datos de documentos con Firestore y alojamiento del frontend con Hosting para compartir una URL web.
+
+Al revisar y adaptar fragmentos practiqué la lectura de **JavaScript, HTML y CSS**, especialmente los eventos de botones y la relación entre el código y la interfaz. Lo hicimos con apoyo de un tutorial y de IA. Java y Python no son los lenguajes de esta implementación.
+
+El propósito del proyecto también me acercó al diseño de recorridos con teclado y apoyo sonoro. Puedo explicar la intención de esos controles y el flujo básico de pedir ayuda, esperar, conversar y finalizar. La accesibilidad y la utilidad con usuarios requieren una evaluación específica.
 
 Son conceptos y experiencia académica básica. La preparación asistida de 2026 no acredita por sí sola dominio independiente de seguridad, infraestructura o todos los componentes del SDK.

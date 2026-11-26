@@ -1,5 +1,19 @@
 # Resultados y aprendizajes
 
+## Lo que aprendí
+
+**Entender el recorrido de una llamada RTC.** Comprendí de forma básica que ambos participantes deben entrar al mismo canal, relacionado con un identificador de sala. Agora aporta las funciones para publicar y recibir audio y video; nuestro trabajo consistió en integrar y adaptar ese uso desde la web.
+
+**Usar Firebase para algo concreto.** Tuve una primera experiencia con Firestore como base de datos de documentos: la información de una sala permite coordinar a quien solicita ayuda con quien puede atenderla. Los documentos contienen datos de la sala; el audio y el video se gestionan mediante Agora.
+
+**Publicar una web con Hosting.** Aprendí que Firebase Hosting permite alojar los archivos del frontend y compartir una URL para abrir el proyecto desde un navegador. El alojamiento es distinto de la base de datos y del servicio de llamadas; no implica por sí solo que los datos se actualicen en tiempo real. La publicación histórica se conserva como antecedente y no se presenta como demo actualizada.
+
+**Leer y modificar código básico.** Con mi equipo revisé fragmentos de JavaScript, HTML y CSS para entender los botones, los eventos y los cambios de interfaz. Usamos una base de tutorial y explicaciones y fragmentos generados por IA. Esta experiencia me ayudó a relacionar el código con lo que ocurría en la pantalla, sin atribuirme un dominio avanzado del lenguaje.
+
+**Pensar en una navegación más sencilla.** Exploré el uso del teclado y del apoyo sonoro para orientar al usuario. Entendí que añadir sonidos no basta para asegurar accesibilidad: también importan los nombres de los controles, el foco y las pruebas con lectores de pantalla y usuarios.
+
+Estos aprendizajes corresponden a una experiencia universitaria grupal. La recuperación asistida de 2026 permitió volver a comprobar la integración y documentar correcciones de estados y cierre; no convierte esas correcciones posteriores en trabajo original del equipo ni en evidencia de dominio independiente.
+
 ## Resultados observados
 
 | Observación | Evidencia | Qué permite concluir |
@@ -12,16 +26,6 @@
 | Cierre simultáneo confirmado | Pruebas del cliente y repetición real | Si el otro participante ya cerró, se verifica el estado sin mostrar un fallo falso. |
 
 La prueba de llamada utilizó medios generados. No se midieron tiempos de atención, satisfacción, mejoras de autonomía ni calidad de audio con participantes humanos. No se atribuyen impactos sociales medidos al prototipo.
-
-## Aprendizajes del caso
-
-**Integrar servicios exige entender sus papeles.** Guardar un documento en Firestore no establece la llamada; entrar en Agora no resuelve por sí solo quién debe ocupar una sala. El recorrido permite explicar ambas piezas.
-
-**El estado importa tanto como la interfaz.** Una sala debe pasar de espera a asignación y cierre de forma coherente. La recuperación corrigió una marca de ayuda completada que se activaba al unirse y un caso de cierre simultáneo.
-
-**La navegación necesita algo más que sonidos.** Los botones deben tener nombres, foco visible y comportamiento nativo de teclado. El apoyo sonoro puede ayudar, pero no acredita accesibilidad validada por sí solo.
-
-**Una demostración debe distinguir su evidencia.** Los roles se representan con medios generados y etiquetas; la conexión es real. Se documentan las correcciones posteriores y la asistencia de IA en lugar de atribuirlas retrospectivamente al equipo.
 
 ## Mejoras razonables
 

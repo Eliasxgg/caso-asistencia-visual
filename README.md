@@ -6,6 +6,22 @@ El proyecto integra **Agora RTC** para la comunicación y **Firebase Authenticat
 
 [Arquitectura y recorrido](docs/ARQUITECTURA_Y_RECORRIDO.md) · [Resultados y aprendizajes](docs/RESULTADOS_Y_APRENDIZAJES.md) · [Contexto y participación](docs/CONTEXTO_Y_PARTICIPACION.md) · [Evidencias](docs/EVIDENCIAS_Y_VALIDACION.md)
 
+## Qué aprendí con este proyecto
+
+| Área | Lo que aprendí |
+|---|---|
+| Llamadas RTC y salas | Comprendí de forma básica cómo dos participantes se conectan a un mismo canal mediante un identificador de sala y comparten audio y video con Agora. |
+| Firebase y Firestore | Tuve una primera experiencia con una base de datos de documentos para guardar y consultar la información de las salas. Aprendí a distinguir esos datos de la comunicación que gestiona Agora. |
+| Publicación web | Aprendí a alojar el frontend con Firebase Hosting y acceder a él mediante una URL, sin tener que ejecutarlo únicamente en mi computadora. |
+| JavaScript, HTML y CSS | Practiqué la lectura y modificación de fragmentos de código: eventos de botones, funciones, controles de llamada y cambios en la interfaz, con apoyo de un tutorial y de IA. |
+| Navegación y apoyo sonoro | Exploré cómo facilitar el recorrido con teclado y mensajes de audio. Entendí la importancia de diseñar controles claros y comprobar su uso con las personas a quienes se dirige la propuesta. |
+
+Mi aprendizaje fue **básico y académico**, centrado en comprender y adaptar la integración de servicios. Trabajamos en grupo sobre una base de tutorial; no desarrollamos un motor RTC desde cero.
+
+## Resultado del proyecto
+
+El resultado es un prototipo web con dos recorridos: solicitar asistencia y ofrecerla. Una sala coordina el encuentro y Agora permite la comunicación de audio y video. En la recuperación documentada se comprobó el recorrido de ambos roles con servicios reales y medios de prueba; las capturas muestran la entrada, la espera, la llamada y la salida.
+
 ## Qué queríamos resolver
 
 Leer una etiqueta, identificar un objeto o interpretar un texto puede requerir apoyo visual. La propuesta era pedir ayuda desde el navegador y conversar con otra persona que pudiera describir lo que veía a través de la cámara.
@@ -96,11 +112,11 @@ Proveedor anónimo habilitado para el acceso del prototipo.
 
 </details>
 
-## Mi participación y aprendizajes
+## Mi participación
 
 Fue un trabajo grupal basado en un tutorial de YouTube. Conservamos su base y adaptamos fragmentos de salas, conexión e interfaz con explicaciones y código asistido por IA. No presento el motor RTC ni toda la aplicación como desarrollo individual desde cero. La referencia exacta del tutorial sigue pendiente de identificar.
 
-El caso me permite explicar la relación entre una sala y un canal RTC, las pistas locales/remotas, la respuesta a eventos y la importancia del foco, las etiquetas y el cierre de recursos. El nivel es académico y básico, coherente con el apoyo recibido. Las correcciones, pruebas y preparación de 2026 también tuvieron asistencia de IA y están diferenciadas del trabajo original.
+Mi aporte estuvo en revisar y adaptar junto al equipo partes del recorrido de salas, la conexión y la interfaz. Para entender los cambios, preguntábamos qué hacía el código y modificábamos fragmentos concretos. Las correcciones, pruebas y preparación de 2026 también tuvieron asistencia de IA y están diferenciadas del trabajo original en [Contexto y participación](docs/CONTEXTO_Y_PARTICIPACION.md).
 
 ## Estado y alcance
 
