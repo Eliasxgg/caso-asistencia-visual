@@ -4,7 +4,7 @@
 
 Proyecto universitario grupal de Ingeniería en Sistemas Computacionales, **Universidad Evangélica de El Salvador (UEES)**. Su finalidad era explorar una web de asistencia visual por videollamada, con acceso sencillo, teclado y apoyo sonoro.
 
-Los servicios conservan evidencia de configuración/Hosting en 2024. La recuperación y las capturas de este caso se prepararon en noviembre de 2026. Esas fechas no se utilizan para inventar una asignatura, un ciclo académico exacto o la fecha de entrega del trabajo. El nombre de la materia no está confirmado y se omite de la presentación.
+Los servicios conservan evidencia de configuración y alojamiento en 2024. En noviembre de 2026 preparé esta recuperación para conservar el proyecto, comprobar su integración y documentar lo realizado por el equipo. Las capturas corresponden a esta recuperación.
 
 ## Mi participación
 
@@ -17,8 +17,6 @@ La base del tutorial se conservó en buena medida. No atribuyo al equipo la auto
 En 2026, con asistencia del agente, se preservaron los originales, se recuperaron los accesos, se corrigieron reglas y ciclo de salas, y se organizaron pruebas y documentación. Se añadieron medios de prueba, rótulos de roles y una presentación más clara al terminar la llamada.
 
 La configuración activa de Agora corresponde al proyecto propio Videollamada y difiere del identificador del archivo histórico. Firebase corresponde al proyecto conservado. La configuración real y la implementación permanecen privadas.
-
-La adaptación posterior con Node.js/WebRTC nativo y SQLite es un complemento distinto. Sus características —como cuentas locales de voluntario— no se atribuyen al original ni aparecen como parte de la demostración principal.
 
 ## Qué puedo explicar a partir del caso
 

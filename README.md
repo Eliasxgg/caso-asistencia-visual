@@ -106,4 +106,4 @@ El caso me permite explicar la relación entre una sala y un canal RTC, las pist
 
 Este es un **caso académico documental**, preparado para compartir en mi CV y futuro portafolio. La versión comprobada se sirve en local y utiliza los servicios en la nube; no se ofrece aquí una demo pública actualizada. El Hosting histórico mantiene código anterior y no se enlaza como demostración vigente.
 
-Antes de un servicio público harían falta, entre otros puntos, autorización RTC por usuario/canal, verificación de voluntarios y validación de accesibilidad y dispositivos reales. No se afirma conformidad WCAG ni resultados de autonomía o atención a usuarios reales. La demo complementaria con WebRTC nativo se conserva privada y no se usa como evidencia de Agora/Firebase en este caso.
+Para una siguiente etapa propongo validar dispositivos y accesibilidad con usuarios, verificar voluntarios y autorizar el acceso RTC por usuario/canal. Los resultados de esta entrega corresponden a una prueba técnica del prototipo.
