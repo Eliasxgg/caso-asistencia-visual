@@ -6,6 +6,14 @@ El proyecto integra **Agora RTC** para la comunicación y **Firebase Authenticat
 
 [Arquitectura y recorrido](docs/ARQUITECTURA_Y_RECORRIDO.md) · [Resultados y aprendizajes](docs/RESULTADOS_Y_APRENDIZAJES.md) · [Contexto y participación](docs/CONTEXTO_Y_PARTICIPACION.md) · [Evidencias](docs/EVIDENCIAS_Y_VALIDACION.md)
 
+## Utilidad del caso y aporte que puedo respaldar
+
+El recorrido busca facilitar que una persona solicite apoyo visual y se conecte con un voluntario. Mi aporte permite revisar controles, estados de sala y conexión de servicios en un prototipo. La utilidad con personas reales y la accesibilidad requieren pruebas específicas; no se han acreditado con esta demostración.
+
+**Tareas y base técnica:** Comprendí cómo salas y canales RTC coordinan una llamada y cómo Firestore conserva su estado. La lectura y adaptación guiada de JavaScript, HTML y CSS me permitió revisar botones, mensajes y conexión. Esa práctica ayuda a describir un problema del recorrido y comprobar ajustes, sin atribuirme el desarrollo del motor RTC.
+
+**Cómo contrastarlo:** Ocho capturas y una prueba local conectada a Agora y Firebase reales. Se documentan creación y asignación de sala, recepción de medios y cierre de ambos roles. Consulta también la participación y las limitaciones documentadas en este repositorio.
+
 ## Qué aprendí con este proyecto
 
 | Área | Lo que aprendí |
